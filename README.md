@@ -162,6 +162,7 @@ git push origin main
 ## Automated Development Log
 
 <!-- STREAK_AGENT_LOG_START -->
+- 2026-11-24: Validated README examples for dry-run command syntax.
 - 2026-11-22: Organized README sections to improve navigation between setup steps and troubleshooting guidance.
 - 2026-11-21: Verified workflow permissions settings for GitHub Actions to ensure proper write access.
 - 2026-11-20: Reviewed README to ensure accurate description of accidental push handling procedures.
@@ -191,6 +192,5 @@ git push origin main
 - 2026-10-02: Organized README sections for clearer setup instructions and added notes on environment activation.
 - 2026-09-25: Reviewed and refined streak-backup.yml to ensure correct schedule alignment.
 - 2026-09-24: Reviewed recent accidental push removals and updated documentation accordingly.
-- 2026-09-23: Refined README timing notes to prevent early backup triggers.
 
 <!-- STREAK_AGENT_LOG_END -->
