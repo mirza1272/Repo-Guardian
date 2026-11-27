@@ -2,7 +2,7 @@ name: Repo Guardian
 
 on:
   schedule:
-    - cron: "30 11 * * *"  # Primary: 16:30 PKT (4:30 PM Karachi)
+    - cron: "0 8 * * *"  # Primary: 13:00 PKT (1:00 PM Karachi)
   workflow_dispatch:
 
 concurrency:
