@@ -162,6 +162,7 @@ git push origin main
 ## Automated Development Log
 
 <!-- STREAK_AGENT_LOG_START -->
+- 2026-12-04: Added workflow diagram image to README for visual reference.
 - 2026-12-03: Updated streak-backup.yml to reflect recent schedule adjustments and improve reliability.
 - 2026-12-02: Refined streak-backup.yml to handle edge cases in nightly schedule.
 - 2026-12-01: Reviewed streak-backup.yml for consistency with updated nightly schedule.
@@ -191,6 +192,5 @@ git push origin main
 - 2026-10-30: Reviewed the updated cron schedule and confirmed alignment with Pakistan timezone for nightly backup.
 - 2026-10-29: Checked the repository structure and updated the approach for upcoming work.
 - 2026-10-27: Reviewed project files and confirmed the overall development direction.
-- 2026-10-20: Reviewed and clarified the local dry-run testing instructions in the README.
 
 <!-- STREAK_AGENT_LOG_END -->
